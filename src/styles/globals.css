@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-rio-noturno font-sans text-areia-clara antialiased;
+  }
+
+  ::selection {
+    @apply bg-petroleo-igarape text-areia-clara;
+  }
+}
