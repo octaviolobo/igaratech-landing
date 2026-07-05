@@ -13,7 +13,6 @@ export function Footer() {
           <div className="flex max-w-sm flex-col gap-4">
             <Logo className="h-24 w-auto self-start" />
             <p className="text-sm leading-relaxed text-areia-clara/70">{siteConfig.tagline}</p>
-            <p className="text-sm text-areia-clara/50">{siteConfig.cities.join(' · ')}</p>
           </div>
 
           <nav className="flex flex-col gap-2">
@@ -29,6 +28,14 @@ export function Footer() {
           </nav>
 
           <div className="flex flex-col gap-2 text-sm text-areia-clara/70">
+            <a
+              href={`https://wa.me/${siteConfig.whatsapp}`}
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors duration-200 hover:text-areia-clara cursor-pointer"
+            >
+              {siteConfig.whatsappDisplay}
+            </a>
             <a
               href={`mailto:${siteConfig.email}`}
               className="transition-colors duration-200 hover:text-areia-clara cursor-pointer"

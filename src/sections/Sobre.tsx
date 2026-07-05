@@ -3,9 +3,9 @@ import { SectionHeading } from '../components/ui/SectionHeading'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
 const highlights = [
-  'Dois sócios desenvolvedores full-stack formados no Canadá',
-  'Um sócio especialista em TI, arquivologia e banco de dados',
-  'Sedes físicas em Porto Velho (RO) e Parauapebas (PA)',
+  'Tecnologia de ponta para qualquer demanda — do caixa da loja ao sistema de um órgão público',
+  'Experiência real com empresas e órgãos públicos da região',
+  'Atendimento presencial — suporte que aparece, não que responde ticket',
 ]
 
 export function Sobre() {
@@ -18,7 +18,7 @@ export function Sobre() {
           <SectionHeading
             kicker="Quem somos"
             title="Uma software house nascida no Norte, para o Norte."
-            subtitle="A Igaratech nasceu de uma pergunta simples: por que o Norte do Brasil ainda depende de fornecedores de tecnologia que nunca pisaram na região?"
+            subtitle="A Igaratech nasceu de uma pergunta simples: por que o Norte do Brasil ainda depende de fornecedores de tecnologia que nunca pisaram na região? Resolvemos isso com tecnologia séria e presença real."
           />
 
           <div className="flex flex-col">

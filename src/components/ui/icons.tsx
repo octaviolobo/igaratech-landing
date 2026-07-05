@@ -60,6 +60,35 @@ export function ShieldCheckIcon({ className = 'h-6 w-6' }: IconProps) {
   )
 }
 
+export function ZapIcon({ className = 'h-6 w-6' }: IconProps) {
+  return (
+    <svg {...baseIconProps} className={className} aria-hidden="true">
+      <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z" />
+    </svg>
+  )
+}
+
+export function UsersIcon({ className = 'h-6 w-6' }: IconProps) {
+  return (
+    <svg {...baseIconProps} className={className} aria-hidden="true">
+      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+      <circle cx="9" cy="7" r="4" />
+      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+    </svg>
+  )
+}
+
+export function CartIcon({ className = 'h-6 w-6' }: IconProps) {
+  return (
+    <svg {...baseIconProps} className={className} aria-hidden="true">
+      <circle cx="8" cy="21" r="1" />
+      <circle cx="19" cy="21" r="1" />
+      <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+    </svg>
+  )
+}
+
 // eslint-disable-next-line react-refresh/only-export-components -- mapa de ícones precisa viver junto dos componentes
 export const iconMap: Record<IconKey, ComponentType<IconProps>> = {
   code: CodeIcon,
@@ -67,4 +96,7 @@ export const iconMap: Record<IconKey, ComponentType<IconProps>> = {
   headset: HeadsetIcon,
   mapPin: MapPinIcon,
   shieldCheck: ShieldCheckIcon,
+  zap: ZapIcon,
+  users: UsersIcon,
+  cart: CartIcon,
 }

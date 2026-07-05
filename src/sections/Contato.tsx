@@ -26,6 +26,23 @@ export function Contato() {
               Enviar e-mail
             </Button>
           </div>
+
+          <div className="flex flex-col gap-1 text-sm text-areia-clara/60">
+            <a
+              href={whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors duration-200 hover:text-areia-clara cursor-pointer"
+            >
+              WhatsApp: {siteConfig.whatsappDisplay}
+            </a>
+            <a
+              href={`mailto:${siteConfig.email}`}
+              className="transition-colors duration-200 hover:text-areia-clara cursor-pointer"
+            >
+              E-mail: {siteConfig.email}
+            </a>
+          </div>
         </div>
       </Container>
     </section>

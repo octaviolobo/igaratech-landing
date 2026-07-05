@@ -2,21 +2,21 @@ import type { Differential } from '../types'
 
 export const differentials: Differential[] = [
   {
-    title: 'Presença física real',
+    title: 'Suporte 100% presencial',
     description:
-      'Enquanto players nacionais atendem por videoconferência, estamos no mesmo fuso horário, na mesma cidade.',
+      'Quando você precisa, a gente aparece. Equipe própria, na sua empresa — nada de call center ou atendimento à distância.',
     icon: 'mapPin',
   },
   {
-    title: 'Sem terceirização',
+    title: 'Tecnologia de ponta para qualquer demanda',
     description:
-      'Equipe própria em Porto Velho e Parauapebas. Sem intermediários, sem rotatividade de atendentes.',
+      'Do caixa da loja ao sistema de um órgão público: a mesma qualidade de entrega, no tamanho que o seu negócio precisa.',
     icon: 'shieldCheck',
   },
   {
-    title: 'Capacidade técnica comprovada',
+    title: 'Parceria de longo prazo',
     description:
-      'Sistemas robustos e modernos para exigências reais de órgãos públicos — não adaptações de prateleira.',
-    icon: 'code',
+      'Não somamos projetos, somamos clientes. Implantamos, treinamos a equipe e seguimos por perto conforme a empresa cresce.',
+    icon: 'users',
   },
 ]

@@ -2,21 +2,33 @@ import type { Service } from '../types'
 
 export const services: Service[] = [
   {
-    title: 'Desenvolvimento de Software Sob Medida',
-    description:
-      'Sistemas construídos para o seu contexto, não adaptados de outro. React, TypeScript, Node.js e bancos de dados relacionais e não-relacionais.',
+    title: 'Software Sob Medida',
+    description: 'Sistemas desenvolvidos conforme a necessidade da sua empresa.',
     icon: 'code',
   },
   {
-    title: 'Implantação de Plataformas de Gestão',
-    description:
-      'Configuramos CRMs e ERPs líderes de mercado, treinamos a equipe e acompanhamos a adoção — do começo ao fim, com suporte local.',
+    title: 'Automações',
+    description: 'Automatização de tarefas e rotinas repetitivas do dia a dia.',
+    icon: 'zap',
+  },
+  {
+    title: 'CRM',
+    description: 'Organização de clientes, vendas e atendimento em um só lugar.',
+    icon: 'users',
+  },
+  {
+    title: 'PDV',
+    description: 'Sistema de frente de caixa para lojas e comércios.',
+    icon: 'cart',
+  },
+  {
+    title: 'Sistemas de Gestão',
+    description: 'Controle de financeiro, estoque e operação da empresa.',
     icon: 'layers',
   },
   {
-    title: 'Suporte Técnico 100% Presencial',
-    description:
-      'Suporte que aparece, não que responde ticket. Equipes em Porto Velho e Parauapebas, sem terceirização.',
+    title: 'Suporte Presencial',
+    description: 'Instalação, treinamento e manutenção na sua cidade.',
     icon: 'headset',
   },
 ]

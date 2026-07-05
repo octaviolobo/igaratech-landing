@@ -15,7 +15,7 @@ export function Servicos() {
             <SectionHeading
               kicker="Serviços"
               title="O que a Igaratech entrega"
-              subtitle="Três frentes de atuação, todas com a mesma equipe presente na região."
+              subtitle="Do caixa da loja ao sistema completo da empresa — tudo com a mesma equipe, presente na região."
               theme="light"
             />
           </div>

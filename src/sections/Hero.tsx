@@ -78,7 +78,7 @@ export function Hero() {
 
       <Container className="relative flex flex-col items-start gap-10 py-32 sm:py-40">
         <div data-hero-animate>
-          <Badge>Porto Velho · Parauapebas</Badge>
+          <Badge>Norte do Brasil</Badge>
         </div>
 
         <h1
@@ -91,8 +91,8 @@ export function Hero() {
         </h1>
 
         <p data-hero-animate className="max-w-xl text-lg leading-relaxed text-areia-clara/60">
-          Desenvolvimento de software sob medida e implantação de plataformas de gestão, com suporte 100%
-          presencial em Porto Velho e Parauapebas — sem depender de quem nunca pisou na região.
+          Software sob medida, automações e sistemas de gestão para a sua empresa — com tecnologia de ponta
+          e suporte 100% presencial.
         </p>
 
         <div data-hero-animate className="flex flex-col gap-4 sm:flex-row">

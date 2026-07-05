@@ -1,4 +1,4 @@
-export type IconKey = 'code' | 'layers' | 'headset' | 'mapPin' | 'shieldCheck'
+export type IconKey = 'code' | 'layers' | 'headset' | 'mapPin' | 'shieldCheck' | 'zap' | 'users' | 'cart'
 
 export interface Service {
   title: string
@@ -21,9 +21,9 @@ export interface SiteConfig {
   companyName: string
   tagline: string
   slogan: string
-  cities: string[]
   email: string
   whatsapp: string
+  whatsappDisplay: string
   socials: {
     linkedin: string
     instagram: string

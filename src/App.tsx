@@ -6,6 +6,7 @@ import { Servicos } from './sections/Servicos'
 import { Diferenciais } from './sections/Diferenciais'
 import { ProjetoDestaque } from './sections/ProjetoDestaque'
 import { Contato } from './sections/Contato'
+import { WhatsAppButton } from './components/ui/WhatsAppButton'
 import { useLenis } from './hooks/useLenis'
 
 function App() {
@@ -23,6 +24,7 @@ function App() {
         <Contato />
       </main>
       <Footer />
+      <WhatsAppButton />
     </>
   )
 }
