@@ -2,7 +2,7 @@
 
 Landing page institucional da **Igaratech Sistemas e Desenvolvimento Ltda.**, software house do Norte do Brasil — software sob medida, automações, CRM, PDV e sistemas de gestão, com suporte 100% presencial.
 
-**Produção:** [igaratech-landing.vercel.app](https://igaratech-landing.vercel.app)
+**Produção:** [www.igaratech.com.br](https://www.igaratech.com.br)
 
 Este projeto é independente do SEMA Capito Demo.
 
