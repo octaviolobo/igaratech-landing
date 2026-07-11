@@ -6,10 +6,11 @@ export interface Service {
   icon: IconKey
 }
 
-export interface Differential {
-  title: string
-  description: string
-  icon: IconKey
+export interface Client {
+  name: string
+  segment: string
+  /** Caminho do logo importado; sem logo o card usa o placeholder de ondas */
+  logo?: string
 }
 
 export interface NavItem {

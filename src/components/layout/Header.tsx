@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
+import { Link, useLocation } from 'react-router'
 import { Logo } from '../ui/Logo'
 import { Button } from '../ui/Button'
 import { Container } from './Container'
@@ -9,26 +10,30 @@ import { useMediaQuery } from '../../hooks/useMediaQuery'
 export function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
   const isDesktop = useMediaQuery('(min-width: 768px)')
+  const { pathname } = useLocation()
 
   return (
     <header className="sticky top-0 z-50 border-b border-areia-clara/10 bg-rio-noturno/90 backdrop-blur">
       <Container className="flex h-20 items-center justify-between">
-        <a href="#top" aria-label="Ir para o topo" className="cursor-pointer">
+        <Link to="/" aria-label="Ir para o início" className="cursor-pointer">
           <Logo />
-        </a>
+        </Link>
 
         {isDesktop ? (
           <nav className="flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
-                href={link.href}
-                className="text-sm font-medium text-areia-clara/80 transition-colors duration-200 hover:text-areia-clara cursor-pointer"
+                to={link.href}
+                aria-current={pathname === link.href ? 'page' : undefined}
+                className={`text-sm font-medium transition-colors duration-200 cursor-pointer ${
+                  pathname === link.href ? 'text-petroleo-claro' : 'text-areia-clara/80 hover:text-areia-clara'
+                }`}
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
-            <Button href="#contato">Fale conosco</Button>
+            <Button to="/contato">Fale conosco</Button>
           </nav>
         ) : (
           <button
@@ -65,16 +70,21 @@ export function Header() {
           >
             <Container className="flex flex-col gap-1 py-4">
               {navLinks.map((link) => (
-                <a
+                <Link
                   key={link.href}
-                  href={link.href}
+                  to={link.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className="px-3 py-3 text-base font-medium text-areia-clara/80 transition-colors duration-200 hover:bg-areia-clara/5 hover:text-areia-clara cursor-pointer"
+                  aria-current={pathname === link.href ? 'page' : undefined}
+                  className={`px-3 py-3 text-base font-medium transition-colors duration-200 cursor-pointer ${
+                    pathname === link.href
+                      ? 'text-petroleo-claro'
+                      : 'text-areia-clara/80 hover:bg-areia-clara/5 hover:text-areia-clara'
+                  }`}
                 >
                   {link.label}
-                </a>
+                </Link>
               ))}
-              <Button href="#contato" onClick={() => setIsMenuOpen(false)} className="mt-2">
+              <Button to="/contato" onClick={() => setIsMenuOpen(false)} className="mt-2">
                 Fale conosco
               </Button>
             </Container>

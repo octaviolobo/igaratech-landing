@@ -12,12 +12,12 @@ interface ScrollAnimationOptions {
 }
 
 export function useScrollAnimation<T extends HTMLElement = HTMLDivElement>({
-  y = 40,
-  duration = 0.9,
+  y = 48,
+  duration = 1.1,
   delay = 0,
   start = 'top 82%',
   childSelector,
-  stagger = 0.12,
+  stagger = 0.14,
 }: ScrollAnimationOptions = {}) {
   const ref = useRef<T | null>(null)
 

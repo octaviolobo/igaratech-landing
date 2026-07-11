@@ -47,8 +47,9 @@ export function initSmoothScroll(): () => void {
   }
 
   lenis = new Lenis({
-    duration: 1.1,
+    duration: 1.6,
     easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+    touchMultiplier: 1.4,
   })
 
   lenis.on('scroll', () => ScrollTrigger.update())

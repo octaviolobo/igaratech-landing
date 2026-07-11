@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { Logo } from '../ui/Logo'
 import { Container } from './Container'
 import { navLinks } from '../../data/navLinks'
@@ -17,13 +18,13 @@ export function Footer() {
 
           <nav className="flex flex-col gap-2">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.href}
-                href={link.href}
+                to={link.href}
                 className="text-sm text-areia-clara/70 transition-colors duration-200 hover:text-areia-clara cursor-pointer"
               >
                 {link.label}
-              </a>
+              </Link>
             ))}
           </nav>
 

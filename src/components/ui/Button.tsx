@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { Link } from 'react-router'
 
 type ButtonVariant = 'solid' | 'outline'
 
@@ -6,6 +7,9 @@ interface ButtonProps {
   variant?: ButtonVariant
   children: ReactNode
   className?: string
+  /** Rota interna (react-router) */
+  to?: string
+  /** Link externo (wa.me, mailto etc.) */
   href?: string
   onClick?: () => void
   type?: 'button' | 'submit'
@@ -26,6 +30,7 @@ export function Button({
   variant = 'solid',
   children,
   className = '',
+  to,
   href,
   onClick,
   type = 'button',
@@ -34,6 +39,14 @@ export function Button({
   ariaLabel,
 }: ButtonProps) {
   const classes = `${baseStyles} ${variantStyles[variant]} ${className}`.trim()
+
+  if (to) {
+    return (
+      <Link to={to} className={classes} aria-label={ariaLabel} onClick={onClick}>
+        {children}
+      </Link>
+    )
+  }
 
   if (href) {
     return (
