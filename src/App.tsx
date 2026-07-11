@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Navigate, Route, Routes, useLocation, useParams } from 'react-router'
+import { Analytics } from '@vercel/analytics/react'
 import { Header } from './components/layout/Header'
 import { Footer } from './components/layout/Footer'
 import { Hero } from './sections/Hero'
@@ -62,11 +63,14 @@ function App() {
   useLenis()
 
   return (
-    <Routes>
-      <Route path="/" element={<Landing />} />
-      <Route path="/:section" element={<SectionRoute />} />
-      <Route path="*" element={<Navigate to="/" replace />} />
-    </Routes>
+    <>
+      <Routes>
+        <Route path="/" element={<Landing />} />
+        <Route path="/:section" element={<SectionRoute />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+      <Analytics />
+    </>
   )
 }
 
