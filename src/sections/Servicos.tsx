@@ -1,6 +1,7 @@
 import { Container } from '../components/layout/Container'
 import { SectionHeading } from '../components/ui/SectionHeading'
 import { Card } from '../components/ui/Card'
+import { MapPinIcon } from '../components/ui/icons'
 import { services } from '../data/services'
 import { useScrollAnimation } from '../hooks/useScrollAnimation'
 
@@ -31,6 +32,11 @@ export function Servicos() {
                 />
               </div>
             ))}
+          </div>
+
+          <div data-reveal className="flex items-center justify-center gap-2 text-sm text-grafite-pedra">
+            <MapPinIcon className="h-4 w-4 text-petroleo-igarape" />
+            <span>Todos os serviços com suporte presencial em Porto Velho e Parauapebas.</span>
           </div>
         </div>
       </Container>

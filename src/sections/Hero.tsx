@@ -121,7 +121,7 @@ export function Hero() {
           >
             Tecnologia que flui
             <br />
-            <span className="font-semibold">até o Norte do Brasil.</span>
+            <span className="font-semibold">até você.</span>
           </h1>
 
           <p data-hero-animate className="max-w-xl text-lg leading-relaxed text-areia-clara/60">

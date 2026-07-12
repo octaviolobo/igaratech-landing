@@ -14,7 +14,7 @@ export const clients: Client[] = [
   },
   {
     name: 'Dudelivery',
-    segment: 'Delivery e logística',
+    segment: 'Tecnologia e automação',
     logo: dudeliveryLogo,
   },
   {

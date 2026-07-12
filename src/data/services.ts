@@ -22,13 +22,8 @@ export const services: Service[] = [
     icon: 'cart',
   },
   {
-    title: 'Sistemas de Gestão',
+    title: 'Sistemas de Gestão (ERP)',
     description: 'Controle de financeiro, estoque e operação da empresa.',
     icon: 'layers',
-  },
-  {
-    title: 'Suporte Presencial',
-    description: 'Instalação, treinamento e manutenção na sua cidade.',
-    icon: 'headset',
   },
 ]
